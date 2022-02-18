@@ -24,7 +24,7 @@ The parameter to be passed is the Array of Strings `characterids` for the book t
 
 Response: `name`, `gender`, `age`
 
-## `POST 'listAllCharacters'`
+## `POST '/listAllCharacters'`
 Get all characters.
 
 Parameters that can be passed are `sort` (object) and `filter`. These parameters are passed as JSON.
