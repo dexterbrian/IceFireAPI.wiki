@@ -5,7 +5,7 @@ Get book data.
 
 Response: String `id`, String `title`, String `authors`, String/Int `commentCount`, Array of Strings `commentids`, Array of Strings `characterids`
 
-## `GET '/listComments/bookid'`
+## `GET '/listComments/(:bookid)'`
 Get comments for a specific book using the `bookid`.
 
 Response: `ipaddress`, `comment`, `time`
