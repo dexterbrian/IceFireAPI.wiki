@@ -3,4 +3,4 @@ The SQL database shall contain one table for the comments. The following will be
 * bookId
 * ipAddress
 * comment
-* time (utc date & time)
+* date (utc date & time)
