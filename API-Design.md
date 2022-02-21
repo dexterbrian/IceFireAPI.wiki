@@ -8,26 +8,19 @@ Response: String `id`, String `title`, String `authors`, String/Int `commentCoun
 ## `GET '/listComments/(:bookid)'`
 Get comments for a specific book using the `bookid`.
 
-Response: `ipaddress`, `comment`, `time`
+Response: `ipaddress`, `comment`, `time`.
 
 ## `POST '/addComment'`
 Adds a comment for a specific book.
 
-Parameters are: `bookid` & `comment`. (request body)
+Parameters are: `bookid` & `comment`. (Passed in the request body).
 
-Response: success or failure message
-
-## `POST '/listBookCharacters'`
-Get characters for a specific book. 
-
-The parameter to be passed is the Array of Strings `characterids` for the book that was clicked by the user. Other parameters that can be passed are `sort` (object) and `filter`. These parameters are passed as JSON.
-
-Response: `name`, `gender`, `age`
+Response: success or failure message.
 
 ## `POST '/listAllCharacters'`
 Get all characters.
 
-Parameters that can be passed are `sort` (object) and `filter`. These parameters are passed as JSON.
+Parameters that can be passed are `sortType`, `sortOrder` and `filter`. These parameters are passed in the request body.
 
 Response: `name`, `gender`, `age`, `characterCount`, `totalCharacterAge` (object containing (age) `inMonths` and `inYears`).
 
