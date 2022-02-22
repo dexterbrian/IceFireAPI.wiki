@@ -7,7 +7,7 @@ Get book data.
 
 **Response:**
 
-A Json object with one item `book` containing arrays of objects as follows: Int `id`, String `title`, Array `authors`, Int `commentCount`, Array `comments`, Array `characters`
+A Json object with one item `books` containing arrays of objects as follows: Int `id`, String `title`, Array `authors`, Int `commentCount`, Array `comments`, Array `characters`
 
 ## `GET '/listComments/(:bookId)'`
 Get comments for a specific book using the `bookId`.
