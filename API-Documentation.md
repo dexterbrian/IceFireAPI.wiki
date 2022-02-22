@@ -5,10 +5,11 @@ Here are the endpoints and parameters needed:
 ## `GET '/listBooks'`
 Get book data.
 
-Response: String `id`, String `title`, String `authors`, String/Int `commentCount`, Array of Strings `commentids`, Array of Strings `characterids`
+Response:
+A Json object with one item `book` containing arrays of objects as follows: Int `id`, String `title`, Array `authors`, Int `commentCount`, Array `comments`, Array `characters`
 
-## `GET '/listComments/(:bookid)'`
-Get comments for a specific book using the `bookid`.
+## `GET '/listComments/(:bookId)'`
+Get comments for a specific book using the `bookId`.
 
 Response: `ipaddress`, `comment`, `time`.
 
