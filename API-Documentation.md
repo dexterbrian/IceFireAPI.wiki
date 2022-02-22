@@ -5,25 +5,46 @@ Here are the endpoints and parameters needed:
 ## `GET '/listBooks'`
 Get book data.
 
-Response:
+**Response:**
+
 A Json object with one item `book` containing arrays of objects as follows: Int `id`, String `title`, Array `authors`, Int `commentCount`, Array `comments`, Array `characters`
 
 ## `GET '/listComments/(:bookId)'`
 Get comments for a specific book using the `bookId`.
 
-Response: `ipaddress`, `comment`, `time`.
+**Response:**
+
+A Json object with two items:
+
+`comments`, containing an array of objects as follows: Int `id`, String `bookId`, String `ipAddress`, String `comment` and String `date`. `date` is in the format _Monday, 21-Feb-22 22:11:49 UTC_.
+
+and `commentCount` containing Int `commentCount`.
 
 ## `POST '/addComment'`
 Adds a comment for a specific book.
 
-Parameters are: `bookid` & `comment`. (Passed in the request body).
+**Request Parameters:**
 
-Response: success or failure message.
+Int `bookId` & String `comment`. (Passed in the request body).
+
+**Response:**
+
+A Json object with a message of success or failure.
 
 ## `POST '/listAllCharacters'`
 Get all characters.
 
-Parameters that can be passed are `sortType`, `sortOrder` and `filter`. These parameters are passed in the request body.
+Request Parameters:
 
-Response: `name`, `gender`, `age`, `characterCount`, `totalCharacterAge` (object containing (age) `inMonths` and `inYears`).
+String `sortType`, String `sortOrder` and String `filter`. These parameters are passed in the request body.
+
+**Response:**
+
+A Json object with three items:
+
+`characters`, containing an array of objects as follows: Int `id`, String `name`, String `gender` and Int `age`.
+
+`characterCount` containing Int `characterCount`,
+
+`totalAge` containing an object as follows: Int `inMonths` and Int `inYears`.
 
