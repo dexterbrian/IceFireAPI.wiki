@@ -39,7 +39,7 @@ Adds a comment for a specific book.
 * Int `bookId`
 * String `comment`
 
-Both parameters are passed in the request body).
+Both parameters are passed in the request body as URL encoded data (application/x-www-form-urlencoded).
 
 **Response:**
 
@@ -54,7 +54,7 @@ Request Parameters:
 * String `sortOrder`
 * String `filter`
 
-These parameters are passed in the request body.
+These parameters are passed in the request body as URL encoded data (application/x-www-form-urlencoded).
 
 **Response:**
 
