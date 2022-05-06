@@ -1,4 +1,4 @@
-This documentation provided below provides information on the endpoints, the parameters needed, and their responses. Work on this documentation is still ongoing so feel free to give any input should you see any issue or any improvements that could be made.
+This documentation provides information on the endpoints, the parameters needed, and their responses. Work on this documentation is still ongoing so feel free to give any input should you see any issue or any improvements that could be made.
 
 Happy Coding! 😊 
 
