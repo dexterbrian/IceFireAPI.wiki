@@ -1,6 +1,6 @@
-This is a draft documentation for the endpoints, the parameters needed, and their responses. Updates are still being made.
+This documentation provided below provides information on the endpoints, the parameters needed, and their responses. Work on this documentation is still ongoing so feel free to give any input should you see any issue or any improvements that could be made.
 
-Here are the endpoints and parameters needed:
+Happy Coding! 😊 
 
 ## `GET '/listBooks'`
 Get book data.
